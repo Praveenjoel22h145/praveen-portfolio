@@ -1,0 +1,110 @@
+{
+  "driveUrl": "https://drive.google.com/drive/folders/104u9WX7hat0twaAjnpr0egH9lXN8TINn?usp=sharing",
+  "resumeUrl": "/Praveen_Joel_P_Video_Editor_Resume.pdf",
+  "person": {
+    "name": "Praveen Joel P",
+    "initials": "PJP",
+    "title": "Video Editor · AI Video & Animation Creator",
+    "location": "Chennai, India",
+    "address": "Manapakkam, Chennai - 600125",
+    "email": "praveenjo2822@gmail.com",
+    "phone": "9962660862",
+    "phoneDisplay": "+91 9962660862",
+    "whatsappUrl": "https://wa.me/919962660862",
+    "bio": "Creative video editor with agency experience at Haashtags (Digital Marketing & Technology Agency) and freelance work in social media videos, motion graphics and posters. I create AI-generated video and animation using Google Flow and Higgsfield, and I build automated editing workflows with Claude and Antigravity.",
+    "languages": ["Tamil", "English"],
+    "otherSkills": ["Team handling", "Microsoft Excel", "Creativity", "Quick learner"]
+  },
+  "experience": [
+    {
+      "role": "Video Editor",
+      "company": "Haashtags – Digital Marketing & Technology Agency",
+      "period": "May 2026 – Dec 2026",
+      "current": false,
+      "highlights": [
+        "Edited videos for brand and client campaigns, including reels, ads and promotional content, using Premiere Pro and After Effects.",
+        "Created motion graphics, animations and visual effects to make content engaging.",
+        "Produced AI-generated video and animation content using Google Flow and Higgsfield to speed up production.",
+        "Wrote and refined AI prompts (prompt engineering) to generate consistent, high-quality video and animation output.",
+        "Automated parts of the editing workflow using Claude and Antigravity.",
+        "Handled and coordinated the team, assigning tasks and keeping edits on schedule.",
+        "Delivered projects on deadline and incorporated client feedback."
+      ]
+    },
+    {
+      "role": "Video & Poster Editor",
+      "company": "Freelance",
+      "period": "Sep 2025 – Present",
+      "current": true,
+      "highlights": [
+        "Designed engaging videos and professional posters for social media and promotions.",
+        "Applied video editing, visual effects and graphic design with a focus on quality and timely delivery."
+      ]
+    },
+    {
+      "role": "Process Executive",
+      "company": "Infosearch BPO Services, Chennai",
+      "period": "Jun 2025 – Feb 2026",
+      "current": false,
+      "highlights": [
+        "Data annotation and labeling for AI/ML projects, including video and image data, with high accuracy and consistency."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "BCA (Bachelor of Computer Applications)",
+      "institution": "Agurchand Manmull Jain College, Madras University",
+      "period": "2022 – 2025",
+      "score": "CGPA 7.0"
+    },
+    {
+      "degree": "HSC",
+      "institution": "Sivanthi Mat Hr Sec School",
+      "period": "2022",
+      "score": "76%"
+    }
+  ],
+  "skills": [
+    {
+      "category": "Video",
+      "tagline": "Cutting, pacing, color & motion",
+      "items": ["Premiere Pro", "After Effects", "DaVinci Resolve (basics)", "CapCut"]
+    },
+    {
+      "category": "Design",
+      "tagline": "Posters, thumbnails & brand graphics",
+      "items": ["Photoshop", "Illustrator", "Canva"]
+    },
+    {
+      "category": "AI",
+      "tagline": "Generative video & workflow automation",
+      "items": ["Google Flow", "Higgsfield", "Prompt Engineering", "Claude", "Antigravity"]
+    }
+  ],
+  "process": [
+    {
+      "step": "01",
+      "title": "Brief",
+      "description": "Lock in the brand hook, target audience, platform aspect ratio, and visual references before cutting a single frame."
+    },
+    {
+      "step": "02",
+      "title": "Edit",
+      "description": "Assemble rhythm-driven cuts, kinetic typography, SFX, and clean color grading in Premiere Pro, After Effects, and DaVinci Resolve."
+    },
+    {
+      "step": "03",
+      "title": "AI Boost",
+      "description": "Generate custom visual scenes with Google Flow & Higgsfield and automate repetitive packaging with Claude & Antigravity."
+    },
+    {
+      "step": "04",
+      "title": "Deliver",
+      "description": "Ship crisp, platform-optimized masters on deadline with fast iteration rounds for client feedback."
+    }
+  ],
+  "contact": {
+    "formspreeEndpoint": ""
+  }
+}

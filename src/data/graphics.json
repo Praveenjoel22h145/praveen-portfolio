@@ -1,0 +1,37 @@
+[
+  {
+    "id": "graphic-01",
+    "src": "/graphics/graphic-01.webp",
+    "width": 1080,
+    "height": 1279,
+    "alt": "Graphic design poster 1"
+  },
+  {
+    "id": "graphic-02",
+    "src": "/graphics/graphic-02.webp",
+    "width": 1024,
+    "height": 1024,
+    "alt": "Graphic design poster 2"
+  },
+  {
+    "id": "graphic-03",
+    "src": "/graphics/graphic-03.webp",
+    "width": 1024,
+    "height": 1024,
+    "alt": "Graphic design poster 3"
+  },
+  {
+    "id": "graphic-04",
+    "src": "/graphics/graphic-04.webp",
+    "width": 1024,
+    "height": 1024,
+    "alt": "Graphic design poster 4"
+  },
+  {
+    "id": "graphic-05",
+    "src": "/graphics/graphic-05.webp",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Graphic design poster 5"
+  }
+]
