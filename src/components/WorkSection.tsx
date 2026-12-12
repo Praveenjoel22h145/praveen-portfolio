@@ -60,8 +60,8 @@ export function WorkSection({ sections, videos, onSelectVideo }: WorkSectionProp
                 <motion.div
                   initial={prefersReduced ? false : { opacity: 0, y: 12 }}
                   whileInView={{ opacity: 1, y: 0 }}
-                  viewport={{ once: true, amount: 0.5 }}
-                  transition={{ duration: 0.45 }}
+                  viewport={{ once: true, amount: 0.05 }}
+                  transition={{ duration: 0.35 }}
                   className="mt-8 flex justify-center sm:mt-10 sm:justify-end"
                 >
                   <a
