@@ -34,6 +34,9 @@ export function Hero({ heroVideo, heroBg, onWatchShowreel }: HeroProps) {
           loop
           playsInline
           preload="metadata"
+          controlsList="nodownload"
+          disablePictureInPicture
+          onContextMenu={(e) => e.preventDefault()}
           aria-hidden="true"
           className="h-full w-full scale-105 object-cover opacity-55 brightness-75 saturate-110"
         />

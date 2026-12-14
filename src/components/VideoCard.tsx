@@ -124,6 +124,9 @@ export function VideoCard({ video, index, onSelect }: VideoCardProps) {
           loop
           playsInline
           preload="none"
+          controlsList="nodownload"
+          disablePictureInPicture
+          onContextMenu={(e) => e.preventDefault()}
           aria-hidden="true"
           onPlaying={() => setPreviewReady(true)}
           className={`pointer-events-none absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
