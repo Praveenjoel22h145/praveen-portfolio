@@ -33,7 +33,6 @@ export function WorkSection({ sections, videos, onSelectVideo }: WorkSectionProp
                     <div className="mb-2 flex items-center gap-3 font-mono text-xs uppercase tracking-[0.22em] text-[#00D4FF]">
                       <span>0{secIdx + 1}</span>
                       <span className="h-px w-8 bg-[#00D4FF]/60" />
-                      <span>Selected Cuts</span>
                     </div>
                     <h2 className="font-display text-3xl font-bold tracking-tight text-[#F8FAFC] sm:text-4xl lg:text-5xl">
                       {section.title}

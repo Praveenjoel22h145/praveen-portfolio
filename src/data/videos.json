@@ -66,10 +66,10 @@
     },
     {
       "id": "reels-ads-03",
-      "title": "The Diner Bar & Restaurant Signature Cocktails",
+      "title": "Malan Jewellery Showroom Experience Reel",
       "section": "reels-ads",
       "sectionTitle": "Reels & Ads",
-      "description": "Vibrant bar lighting, bartender flair, split-screen pours, and red neon logo outro.",
+      "description": "Customer showroom visit, gold necklace try-on, and tabletop mirror reveal.",
       "tools": [
         "Premiere Pro",
         "After Effects",
@@ -78,13 +78,13 @@
       "orientation": "vertical",
       "width": 1080,
       "height": 1920,
-      "duration": 37.42,
-      "score": 8.9,
+      "duration": 91.42,
+      "score": 7.4,
       "featured": true,
       "isHero": false,
-      "src": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797008224/portfolio/reels-ads/reels-ads-03.mp4",
-      "poster": "https://res.cloudinary.com/mvph41yw/image/upload/q_auto,f_auto/v1797008208/portfolio/reels-ads/posters/reels-ads-03-poster.webp",
-      "preview": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797008210/portfolio/reels-ads/previews/reels-ads-03-preview.mp4"
+      "src": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797217728/portfolio/reels-ads/reels-ads-03.mp4",
+      "poster": "https://res.cloudinary.com/mvph41yw/image/upload/q_auto,f_auto/v1797217720/portfolio/reels-ads/posters/reels-ads-03-poster.webp",
+      "preview": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797217722/portfolio/reels-ads/previews/reels-ads-03-preview.mp4"
     },
     {
       "id": "reels-ads-04",
@@ -423,29 +423,6 @@
       "src": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797008327/portfolio/automated-video/automated-video-02.mp4",
       "poster": "https://res.cloudinary.com/mvph41yw/image/upload/q_auto,f_auto/v1797008325/portfolio/automated-video/posters/automated-video-02-poster.webp",
       "preview": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797008329/portfolio/automated-video/previews/automated-video-02-preview.mp4"
-    },
-    {
-      "id": "automated-video-03",
-      "title": "CPL Bhoopalam Gold Chit Scheme Explainer",
-      "section": "automated-video",
-      "sectionTitle": "AI-Automated Editing",
-      "description": "Structured presenter reel combining animated scheme infographics, QR VFX, and jewelry b-roll.",
-      "tools": [
-        "Premiere Pro",
-        "After Effects",
-        "Claude",
-        "Antigravity"
-      ],
-      "orientation": "vertical",
-      "width": 1080,
-      "height": 1920,
-      "duration": 64,
-      "score": 8.3,
-      "featured": true,
-      "isHero": false,
-      "src": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797008347/portfolio/automated-video/automated-video-03.mp4",
-      "poster": "https://res.cloudinary.com/mvph41yw/image/upload/q_auto,f_auto/v1797008327/portfolio/automated-video/posters/automated-video-03-poster.webp",
-      "preview": "https://res.cloudinary.com/mvph41yw/video/upload/q_auto,f_auto/v1797008329/portfolio/automated-video/previews/automated-video-03-preview.mp4"
     },
     {
       "id": "automated-video-04",
